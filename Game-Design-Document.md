@@ -49,10 +49,11 @@ The score will increase based on how long you survive.
 
 In this mode, level stages are applied. Level mechanics is designed based on the difficulty of variable expressions enemies will have. In each stage, the number of enemies are fixed and you are required to defeat all enemies in a certain time. To defeat all of the enemies is the condition of stage clear and let you move on to a next stage. So the goal is to defeat all enemies in each stage and complete all stages.
 
-* items design
+* Items Design
 
 As the game progresses, several useful items will appear. Items are brought by "Algebra-Frog". This frog also has its own variable expression and it will extend and shrink back its tongue in the same way as "Algebra-Robot". An item is put on the tip of the tongue. You can get the item by step on the item.
 
+* items list
   * Speed Up: to make the player's moving speed faster
   * Time Stop: to stop enemies in a certain period of time
   * Algebra Catapult: to throw a stone for a variable expression you set. If the stone hit an enemy, the enemy will be destroyed.
