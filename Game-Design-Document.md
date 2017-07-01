@@ -20,7 +20,7 @@
 ### Game Design
 
 #### Objective
-The goal is to defeat "Algebra-Robot"(Enemy) to survive as long as possible. You will lose if you are hit by "Algebra-Robot". Algebra-Robots will enter into the game field continuously and move around on it, so you have to dodge them and defeat them as quickly as you can.
+The goal is to defeat "Algebra-Robot"(Enemy) to survive as long as possible. You will lose if you are hit by them. They will enter into the game field continuously and move around on it, so you have to dodge or defeat them as quickly as you can.
 
 #### Gameplay Mechanics
 * In General
