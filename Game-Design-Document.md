@@ -26,10 +26,15 @@ The goal is to defeat "Algebra-Robot"(Enemy) to survive for as long as possible.
 This game is designed to learn variable expression. Each Algebra-Robot has its own variable expression and Algebra-Robot will attack according to it.
 
 The game field is a 10×10 grid. Algebra-Robots move around on it randomly. The game character is also on the field and you can control him to move in all directions. You have to control him to dodge Algebra-Robots.
+
 In addition, the field will flash several times at a certain timing and the number of times of the flash will be put into x(variable). Then each "Algebra-Robot" stops at where it is and punches by extending its arm forward for a value of its variable expression.
 (For example, if the field flashes two times and a Algebra-Robot has 2x+1, the Algebra-Robot will punch forward for 5 cells of the field(grid).)
 
-You have to dodge this punch, but you can also defeat them by stepping on an Algebra-Robot's fist when its arm stretch out completely. But an Algebra-Robot is supposed to punch like a boxer, which means it extend its arm and shrink back immediately. 
+You have to dodge this punch, but you can also defeat them by stepping on an Algebra-Robot's fist when its arm stretch out completely. But an Algebra-Robot is supposed to punch like a boxer, which means after extending its arm to punch, it will shrink its arm back immediately, so you are required to anticipate how far the punch will reach by calculating the variable expression before it starts.
+
+This game has two modes, "For Education" and "Endless Play". The former mode is for children who haven't learn variable expression at all, and the latter is for people who have already mastered it.
+
+
 
 
 #### Level Design
