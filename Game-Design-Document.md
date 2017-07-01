@@ -25,7 +25,7 @@ The goal is to defeat "Algebra-Robot"(Enemy) to survive as long as possible. You
 #### Gameplay Mechanics
 * In General
 
-This game is designed to learn variable expression. Each Algebra-Robot has its own variable expression and Algebra-Robot will attack according to it.
+This game is designed to learn variable expression. Each Algebra-Robot has its own variable expression and it will attack according to the value of its variable expression.
 
 The game field is a 10×10 grid. Algebra-Robots move around on it randomly. The game character is also on the field and you can control him to move in all directions. You have to control him to dodge Algebra-Robots.
 
