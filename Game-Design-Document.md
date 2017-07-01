@@ -52,6 +52,7 @@ In this mode, level stages are applied. Level mechanics is designed based on the
 * Items Design
 
 As the game progresses, several useful items will appear. Items are brought by "Algebra-Frog". This frog also has its own variable expression and it will extend and shrink back its tongue in the same way as "Algebra-Robot". An item is put on the tip of the tongue. You can get the item by step on the item.
+You can store items up to five. When you get an item, the item is displayed on your item list. You can use your items anytime by tapping the item on the list.
 
 * items list
   * Speed Up: to make the player's moving speed faster
@@ -60,6 +61,13 @@ As the game progresses, several useful items will appear. Items are brought by "
   * Thunder Generator: to generate thunder in the way to link lightning rots you set. If the thunder hit an enemy, the enemy will be destroyed.
   * ...
 
+* Enemy Types
+
+A basic enemy is "Algebra-Robot" with one variable expression. Variable Expression ranges from "x" to "2x+3-x+1+3x" to "x^2-3-x" to "...".
+
+There is "Union-Algebra-Robot", whose variable expression is composed of multiple other "Algebra-Robot". For  example, "Union-Algebra-Robot" has this kind of valuable expression: "(yellowBot)+2(blueBot)", which means "(yellowBot's valuable expression)+2(blueBot's valuable expression)"
+
+Also, there is "Algebra-Robot" with multiple variable expressions. This enemy will punch not only forward but also other directions for the value of each of variable expressions.
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
