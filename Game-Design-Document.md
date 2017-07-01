@@ -34,7 +34,7 @@ In addition, the field will flash several times at a certain timing and the numb
 
 You have to dodge this punch, but you can also defeat them by stepping on an Algebra-Robot's fist when its arm stretch out completely. But an Algebra-Robot is supposed to punch like a boxer, which means after extending its arm to punch, it will shrink its arm back immediately, so you are required to anticipate how far the punch will reach by calculating the variable expression before it starts.
 
-* Two Mode
+* Two Modes
 
 This game has two modes, "Endless Play" and "For Education". The former mode is for people who have already mastered it, and the latter is for children who haven't learn variable expression at all.
 Both mode have almost same game mechanics, but there is a small difference about the goal.
@@ -49,6 +49,9 @@ The score will increasing based on how long you survive.
 
 In this mode, level stages are applied. Level mechanics is designed based on the difficulty of variable expressions enemies will have. In each stage, the number of enemies are fixed and you are required to defeat all enemies in a certain time. To defeat all of the enemies means stage clear and let you move on to next stage.
 So the goal is to defeat all enemies in each stage and complete all stages.
+
+* items design
+
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
