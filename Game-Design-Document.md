@@ -20,37 +20,44 @@
 ### Game Design
 
 #### Objective
-The goal is to defeat "Algebra-Robot"(Enemy) to survive as long as possible. You will lose if you are hit by them. They will enter into the game field continuously and move around on it, so you have to dodge or defeat them as quickly as you can.
+The goal is to defeat "Algebra-Robot"(enemy) to survive as long as possible. You will lose if you are hit by them. They will enter into the game field continuously and move around on it, so you have to dodge or defeat them as quickly as you can.
 
 #### Gameplay Mechanics
 * In General
 
-This game is designed to learn variable expression. Each Algebra-Robot has its own variable expression and it will attack according to the value of its variable expression.
+This game is designed to learn variable expression. Each of enemies has its own variable expression and it will attack according to the value of its variable expression.
 
-The game field is a 10×10 grid. Algebra-Robots move around on it randomly. The game character is also on the field and you can control him to move in all directions. You have to control him to dodge Algebra-Robots.
+The game field is a 10×10 grid. enemies move around on it randomly. The game character is also on the field and you can control him to move in all directions. You have to control him to dodge enemies.
 
-In addition, the field will flash several times at a certain timing and the number of times of the flash will be put into x(variable). Then each Algebra-Robot stops at where it is and will punch by extending its arm forward for a value of its variable expression.
-(For example, if the field flashes two times and a Algebra-Robot has 2x+1, the Algebra-Robot will punch forward for 5 cells of the field(grid).)
+In addition, the field will flash several times at a certain timing and the number of times of the flash will be put into x(variable). Then each of enemies stops at where it is and will punch by extending its arm forward for a value of its variable expression.
+(For example, if the field flashes two times and an enemy has 2x+1, the enemy will punch forward for 5 cells of the field(grid).)
 
-You have to dodge this punch, but you can also defeat them by stepping on an Algebra-Robot's fist when its arm stretch out completely. But an Algebra-Robot is supposed to punch like a boxer, which means after extending its arm to punch, it will shrink its arm back immediately, so you are required to anticipate how far the punch will reach by calculating the variable expression before it starts.
+You have to dodge this punch, but you can also defeat an enemy by stepping on its fist when its arm stretches out completely. But an enemy is supposed to punch like a boxer, which means it will shrink its arm back right after finishing to extend their arm to punch, so you are required to anticipate how far the punch will reach by calculating the variable expression before it starts.
 
 * Two Modes
 
-This game has two modes, "Endless Play" and "For Education". The former mode is for people who have already mastered it, and the latter is for children who haven't learn variable expression at all.
-Both mode have almost same game mechanics, but there is a small difference about the goal.
+This game has two modes, "Endless Play" and "For Education". The former mode is for people who have already mastered variable expression, and the latter is for children who haven't learn it at all.
+Both modes have almost same game mechanics, but there is a small difference about the goal.
 
 * Endless Play
   
-In this mode, there is only one stage. Enemies appear limitlessly and the pace of spawning enemies will gradually increase. In addition, variable expressions enemies have will be getting complicated.
+In this mode, there is only one stage. Enemies appear limitlessly and the pace of spawning enemies will gradually accelerate. In addition, variable expressions enemies have will be getting complicated.
 In this way, the game will be getting difficult. So what you try to do is to survive as long as you can.
-The score will increasing based on how long you survive.
+The score will increase based on how long you survive.
 
 * For Education
 
-In this mode, level stages are applied. Level mechanics is designed based on the difficulty of variable expressions enemies will have. In each stage, the number of enemies are fixed and you are required to defeat all enemies in a certain time. To defeat all of the enemies means stage clear and let you move on to next stage.
-So the goal is to defeat all enemies in each stage and complete all stages.
+In this mode, level stages are applied. Level mechanics is designed based on the difficulty of variable expressions enemies will have. In each stage, the number of enemies are fixed and you are required to defeat all enemies in a certain time. To defeat all of the enemies is the condition of stage clear and let you move on to a next stage. So the goal is to defeat all enemies in each stage and complete all stages.
 
 * items design
+
+As the game progresses, several useful items will appear. Items are brought by "Algebra-Frog". This frog also has its own variable expression and it will extend and shrink back its tongue in the same way as "Algebra-Robot". An item is put on the tip of the tongue. You can get the item by step on the item.
+
+  * Speed Up: to make the player's moving speed faster
+  * Time Stop: to stop enemies in a certain period of time
+  * Algebra Catapult: to throw a stone for a variable expression you set. If the stone hit an enemy, the enemy will be destroyed.
+  * Thunder Generator: to generate thunder in the way to link lightning rots you set. If the thunder hit an enemy, the enemy will be destroyed.
+  * ...
 
 
 #### Level Design
