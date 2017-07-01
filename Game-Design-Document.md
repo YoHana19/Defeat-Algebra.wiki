@@ -92,7 +92,26 @@ The basic difference between levels is what kind of variable expressions enemies
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Title Scene
+
+
+* Select Mode Menu
+
+
+* GameScene for Endless Play
+
+
+* High Score Scene for Endless Play
+
+
+-------------------------- (Within MVP) ----------------------- 
+
+
+* Select Level Menu for For Education
+
+
+* Level 1-9 GameScene for For Education 
+
 
 #### Controls/Input
 [describe the control scheme used in the game]
