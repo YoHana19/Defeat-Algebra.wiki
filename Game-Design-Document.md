@@ -94,33 +94,55 @@ The basic difference between levels is what kind of variable expressions enemies
 #### Scenes
 * Title Scene
 
-
-* Select Mode Menu
-
+This scene is called firstly, displaying the title. It has mode buttons, "Endless Play" and "For Education" so you will select modes here.
 
 * GameScene for Endless Play
 
+This scene has a grid(field), enemies, a player character, control buttons, items, item holders, a score label, ...
 
-* High Score Scene for Endless Play
 
+* Best Score Scene for Endless Play
 
--------------------------- (Within MVP) ----------------------- 
+Best score is kept track and displayed here.
 
+-------------------------- (Within MVP) -------------------------------
 
 * Select Level Menu for For Education
 
+After selecting For Education mode, this scene is called. When you complete a stage, the level of the stage will be unlocked and displayed here.
 
 * Level 1-9 GameScene for For Education 
 
+Each level GameScene is almost same as GameScene for Endless Play.
 
 #### Controls/Input
-[describe the control scheme used in the game]
+You will control a player character by pressing → ← ↓ ↑ buttons.
+You will use items by tapping each item icon.
+With some items, you will input variable expression or set them at some position.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * GameSceneEndless
+  * GameSceneEducation
+  * MainMenu
+  * LevelSelectMenu
+  * HighScoreMenu
+  * Enemy
+  * Player
+  * items
+  * Grid
+  * 
+
 * SKS
-  * [list SKS files you will need to create]
+  * enemies
+  * a player character
+  * a grid
+  * ↑...buttons
+  * item icons
+  * variable-frogs
+  * item holders
+  * a score label
+  * 
 
 [Back to top ^](#)
 
@@ -128,6 +150,15 @@ The basic difference between levels is what kind of variable expressions enemies
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+* Enemies
+  * spawn enemies automatically
+  * move enemies one cell by one cell of a grid automatically
+  * extend their arms according to their variable expressions
+  * destroy enemies if their fists are stepped on
+* Player
+  * control a player by pressing ↑ ↓ ← → button
+  * a player will die if he is hit by enemies
+*  
 
 #### Week 1
 _planing your game_
