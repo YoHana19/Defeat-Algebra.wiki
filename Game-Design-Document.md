@@ -118,32 +118,47 @@ Each level GameScene is almost same as GameScene for Endless Play.
 #### Controls/Input
 You will control a player character by pressing → ← ↓ ↑ buttons.
 You will use items by tapping each item icon.
-With some items, you will input variable expression or set them at some position.
+With some items, you will input variable expression or set them at some position you want.
 
 #### Classes/SKS
 * Classes
   * GameSceneEndless
     * spawn enemies automatically
+    * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by enemies
+    * make effects when an enemy are destroyed
+    * control a player by pressing ↑ ↓ ← → button
+    * 
   * GameSceneEducation
   * MainMenu
+    * set mode select buttons
   * LevelSelectMenu
+    * set stage level select buttons
+    * unlock stages if they are completed 
   * HighScoreMenu
+    * keep track of best score and display it  
   * Enemy
+    * move enemies one cell by one cell of a grid automatically
+    * make animation of walking for four directions
+    * change direction when an enemy reaches edge of a field
+    * extend and shrink back their arms according to their variable expressions
+    * put several color on enemies 
   * Player
+    * make animation of walking for four directions
   * items
   * Grid
-  * 
+    * calculate the size of one cell
+    * flash the grid random times at a certain timing
 
 * SKS
   * enemies
   * a player character
   * a grid
-  * ↑↓→←buttons
+  * ↑↓←→buttons
   * item icons
   * variable-frog delivering items
   * item holder
   * a score label
-  * 
+  * x label to display a value of x
 
 [Back to top ^](#)
 
@@ -151,19 +166,12 @@ With some items, you will input variable expression or set them at some position
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-* Enemies
-  * spawn enemies automatically
-  * move enemies one cell by one cell of a grid automatically
-  * extend their arms according to their variable expressions
-  * destroy enemies if their fists are stepped on
-* Player
-  * control a player by pressing ↑ ↓ ← → button
-  * a player will die if he is hit by enemies
-*  
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* gather all materials to use in the game and make animation of enemy and player.
+
+grid, enemy, player, ↑↓←→buttons, items(speedUp, stopTime, catapult, lightningRod)
 
 #### Week 2
 _finishing a playable build_
