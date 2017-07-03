@@ -124,7 +124,7 @@ With some items, you will input variable expression or set them at some position
 * Classes
   * GameSceneEndless
     * make spawn enemies mechanics
-    * make spawn flog(items) mechanics
+    * make spawn frog(items) mechanics
     * put item you get into item holder
     * use item when tapping item in item holder  
     * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by enemies
@@ -133,8 +133,9 @@ With some items, you will input variable expression or set them at some position
     * make score mechanics
   * GameSceneEducation
     * move to next stage automatically when player defeat all enemies in a stage
-    * set timer for timeout
+    * set timeout mechanics
     * make mechanics to set up variable expression on each enemy in each stage
+    * make score mechanics
   * MainMenu
     * set mode select buttons
   * LevelSelectMenu
@@ -148,7 +149,7 @@ With some items, you will input variable expression or set them at some position
     * change direction when an enemy reaches edge of a field
     * make mechanics to set up variable expression on each enemy
     * extend and shrink back their arms according to their variable expressions
-    * put several color on enemies 
+    * put several color on enemies
   * Flog
     * make animation of extend tongue
   * Player
@@ -189,19 +190,45 @@ grid(done), enemy(done), player(done), ↑↓←→buttons(done), items(speedUp,
 #### Week 2
 _finishing a playable build_
 * finish endless play mode without items
+  * move enemies one cell by one cell of a grid automatically
+  * change direction when an enemy reaches edge of a field
+  * extend and shrink back their arms according to their variable expressions
+  * control player by tapping ←→↑↓button
+  * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by
+  * make effects when an enemy are destroyed
+  * make spawn enemies mechanics
+  * make mechanics to set up variable expression on each enemy
+  * flash the grid random times at a certain timing
+  * make score mechanics
 
 #### Week 3
-* make item system(speedUp, stopTime) and build for education mode by level 5 
+* make item system(speedUp, stopTime) and build for education mode by level 5
+  * make animation of extend tongue
+  * make spawn frog(items) mechanics
+  * put item you get into item holder
+  * use item when tapping item in item holder
+  * speedUp
+  * stopTime
+  * set timeout mechanics
+  * make mechanics to set up variable expression on each enemy in each stage
+  * make score mechanics
 
 #### Week 4
 * finish item system and for education mode
+  * catapult
+  * lightning rod
+  * make mechanics to set up variable expression on each enemy in each stage
 
 #### Week 5
 _starting the polish_
 * finish level select menu and high score menu and tweak some constants like speed of enemy
+  * set stage level select buttons
+  * unlock stages if they are completed
+  * keep track of best score and display it
 
 #### Week 6
 _submitting to the App Store_
 * tweak some constants like speed of enemy, UI and make other type of enemy if I can.
+  * put several color on enemies
 
 [Back to top ^](#)
