@@ -191,17 +191,17 @@ _finishing a playable build_
 * finish endless play mode without items
 
 #### Week 3
-* 
+* make item system(speedUp, stopTime) and build for education mode by level 5 
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* finish item system and for education mode
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* finish level select menu and high score menu and tweak some constants like speed of enemy
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* tweak some constants like speed of enemy, UI and make other type of enemy if I can.
 
 [Back to top ^](#)
