@@ -130,6 +130,7 @@ With some items, you will input variable expression or set them at some position
     * make effects when an enemy are destroyed
     * control a player by pressing ↑ ↓ ← → button
     * make score mechanics
+    * make tutorial
   * GameSceneEducation
     * move to next stage automatically when player defeat all enemies in a stage
     * set timeout mechanics
@@ -202,7 +203,8 @@ _finishing a playable build_
   * make score mechanics
 
 #### Week 3
-* make item system(speedUp, stopTime) and build for education mode by level 5
+* make tutorial and item system(speedUp, stopTime) and build for education mode by level 5
+  * make tutorial
   * make animation of extend tongue
   * make spawn frog(items) mechanics
   * put item you get into item holder
