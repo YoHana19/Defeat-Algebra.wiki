@@ -92,7 +92,7 @@ The basic difference between levels is what kind of variable expressions enemies
 ### Technical
 
 #### Scenes
-* Title Scene
+* Main Menu
 
 This scene is called firstly, displaying the title. It has mode buttons, "Endless Play" and "For Education" so you will select modes here.
 
@@ -123,12 +123,18 @@ With some items, you will input variable expression or set them at some position
 #### Classes/SKS
 * Classes
   * GameSceneEndless
-    * spawn enemies automatically
+    * make spawn enemies mechanics
+    * make spawn flog(items) mechanics
+    * put item you get into item holder
+    * use item when tapping item in item holder  
     * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by enemies
     * make effects when an enemy are destroyed
     * control a player by pressing ↑ ↓ ← → button
-    * 
+    * make score mechanics
   * GameSceneEducation
+    * move to next stage automatically when player defeat all enemies in a stage
+    * set timer for timeout
+    * make mechanics to set up variable expression on each enemy in each stage
   * MainMenu
     * set mode select buttons
   * LevelSelectMenu
@@ -140,11 +146,18 @@ With some items, you will input variable expression or set them at some position
     * move enemies one cell by one cell of a grid automatically
     * make animation of walking for four directions
     * change direction when an enemy reaches edge of a field
+    * make mechanics to set up variable expression on each enemy
     * extend and shrink back their arms according to their variable expressions
     * put several color on enemies 
+  * Flog
+    * make animation of extend tongue
   * Player
     * make animation of walking for four directions
   * items
+    * speedUp: make player's speed of movement fast
+    * StopTime: stop enemies
+    * catapult: set position of catapult and throw stone as far as variable expression player set, enemies that is hit by this stone will be destroyed
+    * lightningRod: set position of two rod then thunder will link them, enemies that is hit by this thunder will be destroyed
   * Grid
     * calculate the size of one cell
     * flash the grid random times at a certain timing
@@ -169,16 +182,16 @@ With some items, you will input variable expression or set them at some position
 
 #### Week 1
 _planing your game_
-* gather all materials to use in the game and make animation of enemy and player.
+* gather all materials to use in the game, make animation of walking of enemy and player and make main menu.
 
-grid, enemy, player, ↑↓←→buttons, items(speedUp, stopTime, catapult, lightningRod)
+grid(done), enemy(done), player(done), ↑↓←→buttons(done), items(speedUp, stopTime, catapult, stone, lightningRod, thunder), item holder, flog, backgrounds, buttons
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* finish endless play mode without items
 
 #### Week 3
-* [goals for the week]
+* 
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
