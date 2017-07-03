@@ -98,8 +98,7 @@ This scene is called firstly, displaying the title. It has mode buttons, "Endles
 
 * GameScene for Endless Play
 
-This scene has a grid(field), enemies, a player character, control buttons, items, item holders, a score label, ...
-
+In this scene, you can play Endless Play mode. Enemies keep to appear limitlessly and you will try to dodge or defeat them to survive as long as you can.
 
 * Best Score Scene for Endless Play
 
@@ -113,7 +112,7 @@ After selecting For Education mode, this scene is called. When you complete a st
 
 * Level 1-9 GameScene for For Education 
 
-Each level GameScene is almost same as GameScene for Endless Play.
+Each level GameScene is almost same as GameScene for Endless Play. But time limit will be set and the number of enemies to appear is decided.
 
 #### Controls/Input
 You will control a player character by pressing → ← ↓ ↑ buttons.
@@ -150,6 +149,7 @@ With some items, you will input variable expression or set them at some position
     * make mechanics to set up variable expression on each enemy
     * extend and shrink back their arms according to their variable expressions
     * put several color on enemies
+    * set up "Union-Algebra-Robot"
   * Flog
     * make animation of extend tongue
   * Player
