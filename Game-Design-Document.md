@@ -123,6 +123,7 @@ With some items, you will input variable expression or set them at some position
 #### Classes/SKS
 * Classes
   * GameSceneEndless
+    * spawn enemies automatically
   * GameSceneEducation
   * MainMenu
   * LevelSelectMenu
@@ -137,10 +138,10 @@ With some items, you will input variable expression or set them at some position
   * enemies
   * a player character
   * a grid
-  * ↑...buttons
+  * ↑↓→←buttons
   * item icons
-  * variable-frogs
-  * item holders
+  * variable-frog delivering items
+  * item holder
   * a score label
   * 
 
