@@ -30,7 +30,6 @@ The goal is to defeat all of "Algebra-Robot"(enemy) in fixed period.
 
 You will lose if you are hit by them. They will enter into the game field continuously and move around on it, so you have to dodge or defeat them as quickly as you can.
 
-
 #### Gameplay Mechanics
 * In General
 
@@ -51,8 +50,9 @@ Both modes have almost same game mechanics, but there is a small difference abou
 * Endless Play
   
 In this mode, there is only one stage. Enemies appear limitlessly and the pace of spawning enemies will gradually accelerate. In addition, variable expressions enemies have will be getting complicated.
-In this way, the game will be getting difficult. So what you try to do is to survive as long as you can.
-The score will increase based on how long you survive.
+In this way, the game will be getting difficult. A comic book is generated at some cell of the grid randomly and you try to get it to get score.
+So what you try to do is to survive as long as possible and get as many comic books as you can.
+The score will increase based on how many comic books you have got.
 
 * For Education
 
