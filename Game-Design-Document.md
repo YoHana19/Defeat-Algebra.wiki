@@ -20,7 +20,16 @@
 ### Game Design
 
 #### Objective
-The goal is to defeat "Algebra-Robot"(enemy) to survive as long as possible. You will lose if you are hit by them. They will enter into the game field continuously and move around on it, so you have to dodge or defeat them as quickly as you can.
+* In Endless Play mode
+
+The goal is to defeat "Algebra-Robot"(enemy) to survive as long as possible and get a comic book as much as you can. 
+
+* In For Education mode
+
+The goal is to defeat all of "Algebra-Robot"(enemy) in fixed period.
+
+You will lose if you are hit by them. They will enter into the game field continuously and move around on it, so you have to dodge or defeat them as quickly as you can.
+
 
 #### Gameplay Mechanics
 * In General
