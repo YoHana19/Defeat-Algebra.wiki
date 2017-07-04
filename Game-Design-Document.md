@@ -109,8 +109,11 @@ This scene is called firstly, displaying the title. It has mode buttons, "Endles
 
 In this scene, you can play Endless Play mode. Enemies keep to appear limitlessly and you will try to dodge or defeat them to survive as long as you can.
 
-![img_4793](https://user-images.githubusercontent.com/25522631/27810834-07536c36-6014-11e7-9e1f-5e31303c45b3.JPG)
+![paperprototype1](https://user-images.githubusercontent.com/25522631/27810961-7b36a73e-6015-11e7-87dd-2417de50572f.png)
 
+If a punch of enemies reaches the edge of the grid before stretching out, it will keep extending their arm from the opposite edge. 
+
+![paperprototype2](https://user-images.githubusercontent.com/25522631/27810963-7db8bf42-6015-11e7-8927-2cddbc6fd417.png)
 
 * Best Score Scene for Endless Play
 
