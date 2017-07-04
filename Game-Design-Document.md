@@ -109,6 +109,8 @@ This scene is called firstly, displaying the title. It has mode buttons, "Endles
 
 In this scene, you can play Endless Play mode. Enemies keep to appear limitlessly and you will try to dodge or defeat them to survive as long as you can.
 
+
+
 * Best Score Scene for Endless Play
 
 Best score is kept track and displayed here.
@@ -137,7 +139,8 @@ With some items, you will input variable expression or set them at some position
     * use item when tapping item in item holder  
     * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by enemies
     * make effects when an enemy are destroyed
-    * control a player by pressing ↑ ↓ ← → button
+    * control a player by swiping
+    * generate comic books
     * make score mechanics
     * make tutorial
   * GameSceneEducation
@@ -177,7 +180,7 @@ With some items, you will input variable expression or set them at some position
   * enemies
   * a player character
   * a grid
-  * ↑↓←→buttons
+  * a comic book
   * item icons
   * variable-frog delivering items
   * item holder
@@ -195,7 +198,7 @@ With some items, you will input variable expression or set them at some position
 _planing your game_
 * gather all materials to use in the game, make animation of walking of enemy and player and make main menu.
 
-grid(done), enemy(done), player(done), ↑↓←→buttons(done), items(speedUp, stopTime, catapult, stone, lightningRod, thunder), item holder, flog, backgrounds, buttons
+grid(done), enemy(done), player(done), comic book, items(speedUp, stopTime, catapult, stone, lightningRod, thunder), item holder, flog, backgrounds, buttons
 
 #### Week 2
 _finishing a playable build_
@@ -209,6 +212,7 @@ _finishing a playable build_
   * make spawn enemies mechanics
   * make mechanics to set up variable expression on each enemy
   * flash the grid random times at a certain timing
+  * generate comic books
   * make score mechanics
 
 #### Week 3
