@@ -130,7 +130,7 @@ After selecting For Education mode, this scene is called. When you complete a st
 Each level GameScene is almost same as GameScene for Endless Play. But time limit will be set and the number of enemies to appear is decided.
 
 #### Controls/Input
-You will control a player character by pressing → ← ↓ ↑ buttons.
+You will control a player character by swiping screen in all directions and single touch for stop.
 You will use items by tapping each item icon.
 With some items, you will input variable expression or set them at some position you want.
 
