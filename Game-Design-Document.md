@@ -213,7 +213,7 @@ With some items, you will input variable expression or set them at some position
 _planing your game_
 * gather materials to use in the game, make animation of walking of enemy and player.
 
-grid(done), enemy(done), player(done), backGrounds[GameScene(done), MainMenu, LevelMenu, HighScoreMenu], comicBook, items[speedUp, stopTime, catapult, stone, lightningRod, thunder], frog, buttons
+grid(done), enemy(done), player(done), gameConsole(done), backGrounds[GameScene(done), MainMenu, LevelMenu, HighScoreMenu], items[speedUp, stopTime, catapult, stone, lightningRod, thunder], frog, buttons
 
 #### Week 2
 _finishing a playable build_
