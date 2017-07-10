@@ -193,7 +193,10 @@ With some items, you will input variable expression or set them at some position
 
 ![grid](https://user-images.githubusercontent.com/25522631/28005034-4899a186-64fd-11e7-8771-426d192cf159.png)
 
-  * a comic book
+  * a game console
+
+![gameconsole](https://user-images.githubusercontent.com/25522631/28006402-fca889a2-6503-11e7-8a73-41e771a42f76.png)
+
   * item icons
   * variable-frog delivering items
   * a score label
