@@ -196,7 +196,6 @@ With some items, you will input variable expression or set them at some position
   * a comic book
   * item icons
   * variable-frog delivering items
-  * item holder
   * a score label
   * x label to display a value of x
 
@@ -209,54 +208,67 @@ With some items, you will input variable expression or set them at some position
 
 #### Week 1
 _planing your game_
-* gather all materials to use in the game, make animation of walking of enemy and player and make main menu.
+* gather materials to use in the game, make animation of walking of enemy and player.
 
-grid(done), enemy(done), player(done), comic book, items(speedUp, stopTime, catapult, stone, lightningRod, thunder), item holder, flog, backgrounds, buttons
+grid(done), enemy(done), player(done), backGrounds[GameScene(done), MainMenu, LevelMenu, HighScoreMenu], comicBook, items[speedUp, stopTime, catapult, stone, lightningRod, thunder], frog, buttons
 
 #### Week 2
 _finishing a playable build_
 * finish endless play mode without items
-  * move enemies one cell by one cell of a grid automatically
-  * change direction when an enemy reaches edge of a field
-  * extend and shrink back their arms according to their variable expressions
-  * control player by tapping ←→↑↓button
-  * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by
-  * make effects when an enemy are destroyed
-  * make spawn enemies mechanics
-  * make mechanics to set up variable expression on each enemy
-  * flash the grid random times at a certain timing
-  * generate comic books
-  * make score mechanics
+  * move enemies one cell by one cell of a grid automatically(done)
+  * control player by swiping(done)
+  * extend and shrink back their arms according to their variable expressions:4h
+  * generate punch from opposite side when it reach the edge of the grid:3h
+  * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by:3h
+  * make mechanics to set up variable expression on each enemy:3h
+  * flash the grid random times at a certain timing:1h
+  * make spawn enemies mechanics:2h
+  * generate comic books:1h
+  * make score mechanics:1h
+  * make effects when an enemy are destroyed:3h
+
+18h
 
 #### Week 3
-* make tutorial and item system(speedUp, stopTime) and build for education mode by level 5
-  * make tutorial
-  * make animation of extend tongue
-  * make spawn frog(items) mechanics
-  * put item you get into item holder
-  * use item when tapping item in item holder
-  * speedUp
-  * stopTime
-  * set timeout mechanics
-  * make mechanics to set up variable expression on each enemy in each stage
-  * make score mechanics
+* make MainMenu, tutorial and item system(speedUp, stopTime) and build for education mode by level 5
+  * make MainMenu:3h
+  * make tutorial:6h
+  * make animation of extend tongue:3h
+  * make spawn frog(items) mechanics:4h
+  * put item you get into item holder:3h
+  * use item when tapping item in item holder:3h
+  * speedUp:1h
+  * stopTime:2h
+  * set timeout mechanics:2h
+  * make mechanics to set up variable expression on each enemy in each stage:8h
+  * make score mechanics:3h
+  * polish game constants:6h
+
+35h
 
 #### Week 4
 * finish item system and for education mode
-  * catapult
-  * lightning rod
-  * make mechanics to set up variable expression on each enemy in each stage
+  * catapult:12h
+  * lightning rod:3h
+  * make mechanics to set up variable expression on each enemy in each stage:8h
+  * polish game constants:6h
+  * add sound:6h
+
+35h
 
 #### Week 5
 _starting the polish_
 * finish level select menu and high score menu and tweak some constants like speed of enemy
-  * set stage level select buttons
-  * unlock stages if they are completed
-  * keep track of best score and display it
+  * set stage level select buttons:3h
+  * unlock stages if they are completed:5h
+  * keep track of best score and display it:12h
+  * make other type of enemies:15h
+
+35h
 
 #### Week 6
 _submitting to the App Store_
 * tweak some constants like speed of enemy, UI and make other type of enemy if I can.
-  * put several color on enemies
+  * put several color on enemies:10h
 
 [Back to top ^](#)
