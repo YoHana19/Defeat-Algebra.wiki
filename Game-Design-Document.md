@@ -182,8 +182,17 @@ With some items, you will input variable expression or set them at some position
 
 * SKS
   * enemies
+
+![front1](https://user-images.githubusercontent.com/25522631/28005028-3f933e8a-64fd-11e7-9e5d-cd3fd7f3aea2.png)
+
   * a player character
+
+![herofront](https://user-images.githubusercontent.com/25522631/28005013-2ce7db6a-64fd-11e7-91e4-4511d7ec5302.png)
+ 
   * a grid
+
+![grid](https://user-images.githubusercontent.com/25522631/28005034-4899a186-64fd-11e7-8771-426d192cf159.png)
+
   * a comic book
   * item icons
   * variable-frog delivering items
