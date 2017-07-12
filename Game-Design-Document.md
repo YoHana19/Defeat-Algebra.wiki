@@ -220,9 +220,9 @@ _finishing a playable build_
 * finish endless play mode without items
   * move enemies one cell by one cell of a grid automatically(done)
   * control player by swiping(done)
-  * extend and shrink back their arms according to their variable expressions:4h
-  * generate punch from opposite side when it reach the edge of the grid:3h
-  * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by:3h
+  * extend and shrink back their arms according to their variable expressions:4h(done)
+  * generate punch from opposite side when it reach the edge of the grid:3h(done)
+  * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by:3h(done)
   * make mechanics to set up variable expression on each enemy:3h
   * flash the grid random times at a certain timing:1h
   * make spawn enemies mechanics:2h
