@@ -223,19 +223,22 @@ _finishing a playable build_
   * extend and shrink back their arms according to their variable expressions:4h(done)
   * generate punch from opposite side when it reach the edge of the grid:3h(done)
   * make collision mechanics: destroy enemies if their fists are stepped on / a player will die if he is hit by:3h(done)
-  * make mechanics to set up variable expression on each enemy:3h
-  * flash the grid random times at a certain timing:1h
-  * make spawn enemies mechanics:2h
-  * generate comic books:1h
-  * make score mechanics:1h
-  * make effects when an enemy are destroyed:3h
+  * make mechanics to set up variable expression on each enemy:3h(done)
+  * flash the grid random times at a certain timing:1h(done)
+  * make spawn enemies mechanics:2h(done)
+  * generate game consoles:1h(done)
+  * generate mines as a tool to destroy enemy:1h(done)
+  * make score mechanics:1h(done)
+  * make tutorial:6h(done)
+
+Note:I realize the game should be turn based to give user enough time to count the number of grid.
 
 18h
 
 #### Week 3
 * make MainMenu, tutorial and item system(speedUp, stopTime) and build for education mode by level 5
+  * modify the game to turn based:6h
   * make MainMenu:3h
-  * make tutorial:6h
   * make animation of extend tongue:3h
   * make spawn frog(items) mechanics:4h
   * put item you get into item holder:3h
@@ -245,7 +248,7 @@ _finishing a playable build_
   * set timeout mechanics:2h
   * make mechanics to set up variable expression on each enemy in each stage:8h
   * make score mechanics:3h
-  * polish game constants:6h
+  * make effects when an enemy are destroyed:3h
 
 35h
 
